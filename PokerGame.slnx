@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Services/">
+    <Project Path="Gateway/Gateway.csproj" />
+    <Project Path="IdentityService/IdentityService.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Project Path="Common/Common.csproj" Id="f85739c3-90ca-45d1-a5f0-58a0bff7321c" />
+  <Project Path="PokerGame.AppHost/PokerGame.AppHost.csproj" />
+  <Project Path="PokerGame.ServiceDefaults/PokerGame.ServiceDefaults.csproj" />
+</Solution>
